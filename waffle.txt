@@ -1,6 +1,11 @@
 Device Changelog
 =========
 
+08/30/2026
+----------
+- Updated blobs and firmware from OOS 16.0.10.501
+- Upstreamed kernel to 6.1.176
+
 07/12/2026
 ----------
 - Upstreamed kernel to 6.1.174
