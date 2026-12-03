@@ -1,6 +1,15 @@
 Device Changelog
 =========
 
+12/03/2026
+----------
+- Ported Oplus camera and gallery
+- Added Yaap's bypass charging
+- Added OnePlus Parts: Core control, gpu and cpu frequency manager, game specific thermal and fps limits, and more (settings> system> OnePlus Parts)
+- Integrated Melody for Oppo/Oneplus headphone control (bluetooth settings > Earbud settings)
+- Added Duck RKP HAL
+- Fixed reconnection delay when toggling wifi
+
 08/30/2026
 ----------
 - Updated blobs and firmware from OOS 16.0.10.501
