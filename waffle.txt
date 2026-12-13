@@ -1,6 +1,13 @@
 Device Changelog
 =========
 
+12/13/2026
+----------
+- Removed Duck RKP
+- Fixed PowerInsight current and capacity readings
+- Updated carrier configs from OOS
+- Refreshed Oneplus Parts UI and added display brightness controls
+
 12/03/2026
 ----------
 - Ported Oplus camera and gallery
